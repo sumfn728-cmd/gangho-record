@@ -1,0 +1,12 @@
+{
+  "name": "gangho-record-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered wuxia life simulation prototype",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
